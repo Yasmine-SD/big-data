@@ -1,0 +1,13 @@
+﻿pandas
+numpy
+pymongo
+neo4j
+redis
+scikit-learn
+xgboost
+streamlit
+plotly
+pytest
+python-dotenv
+tqdm
+pyarrow
