@@ -1,0 +1,18 @@
+{
+  "filtre par hote emetteur": {
+    "sans_index_ms": 409.8,
+    "avec_index_ms": 22.2
+  },
+  "comptage par label": {
+    "sans_index_ms": 783.0,
+    "avec_index_ms": 206.3
+  },
+  "filtre port+proto": {
+    "sans_index_ms": 939.3,
+    "avec_index_ms": 114.7
+  },
+  "plage de temps": {
+    "sans_index_ms": 986.4,
+    "avec_index_ms": 12.5
+  }
+}
